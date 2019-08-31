@@ -20,3 +20,4 @@
   ## 5.uavandqgc 飞机及地面站及管理对象GSManager/UavManager；动态库，动态加载
   
   使用代码请帮忙点赞，您的支持是我前进的动力
+e-mail：hsj8262@163.com
